@@ -1,0 +1,31 @@
+{
+  "documentos": [
+    {
+      "documento": "Machine Learning - Bloque 1.pdf",
+      "paginas": 81,
+      "chunks": 91,
+      "paginas_sin_texto": [],
+      "sha256": "6db111fdeba694ce0f0b439cb075d0e2e58b8e0e691dcd02784931034c275539"
+    },
+    {
+      "documento": "Machine Learning - Bloque 2.pdf",
+      "paginas": 55,
+      "chunks": 62,
+      "paginas_sin_texto": [],
+      "sha256": "3bbd2871d4527113b2c5f6d52bdb66179b0a0be19a4110ccbda89408f86a369d"
+    },
+    {
+      "documento": "Machine Learning - Bloque 3.pdf",
+      "paginas": 79,
+      "chunks": 84,
+      "paginas_sin_texto": [],
+      "sha256": "ea050f8129ea135bd1f2c6149c8bebc228ac37175a97962e6068d02a66302703"
+    }
+  ],
+  "total_chunks": 237,
+  "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "dimensiones": 384,
+  "max_tokens": 128,
+  "limite_tokens": 128
+}

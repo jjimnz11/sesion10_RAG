@@ -1,0 +1,62 @@
+[
+  {
+    "pregunta": "¿Qué es el aprendizaje automático o Machine Learning?",
+    "respuesta": "El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. [Machine Learning - Bloque 1.pdf, p.76]\nEl Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. [Machine Learning - Bloque 2.pdf, p.5]",
+    "recuperados": [
+      {
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 76,
+        "distancia": 0.2533,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "distancia": 0.2583,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "distancia": 0.2837,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 4,
+        "distancia": 0.3372,
+        "aceptado": true
+      }
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la receta de la tortilla de patatas?",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 66,
+        "distancia": 0.7425,
+        "aceptado": false
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "distancia": 0.8504,
+        "aceptado": false
+      },
+      {
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 46,
+        "distancia": 0.8627,
+        "aceptado": false
+      },
+      {
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 29,
+        "distancia": 0.8674,
+        "aceptado": false
+      }
+    ]
+  }
+]

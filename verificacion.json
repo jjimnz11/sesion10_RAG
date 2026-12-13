@@ -1,0 +1,50 @@
+{
+  "filas_por_documento": [
+    {
+      "documento": "Machine Learning - Bloque 1.pdf",
+      "chunks": 91,
+      "dimensiones": 384
+    },
+    {
+      "documento": "Machine Learning - Bloque 2.pdf",
+      "chunks": 62,
+      "dimensiones": 384
+    },
+    {
+      "documento": "Machine Learning - Bloque 3.pdf",
+      "chunks": 84,
+      "dimensiones": 384
+    }
+  ],
+  "recuperacion_definicion": "OK: Bloque 2, página 5",
+  "negativo_relacionado": {
+    "pregunta": "¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 46,
+        "distancia": 0.4478,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "distancia": 0.4539,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 1,
+        "distancia": 0.4926,
+        "aceptado": true
+      },
+      {
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 1,
+        "distancia": 0.4926,
+        "aceptado": true
+      }
+    ]
+  }
+}

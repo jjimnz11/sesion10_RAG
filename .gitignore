@@ -1,0 +1,20 @@
+# Material académico privado y sus derivados
+*.pdf
+*.PDF
+docs_privados/
+*.zip
+*.sql
+*.dump
+*.sqlite*
+*.npy
+*.npz
+# Credenciales, modelos y entorno
+.env
+.env.*
+!.env.example
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
