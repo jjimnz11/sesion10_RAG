@@ -78,3 +78,28 @@ Adaptación del flujo didáctico del repositorio `rag-chatbot` del profesor y la
 
 - [PGVector para Python y psycopg](https://github.com/pgvector/pgvector-python)
 - [SentenceTransformer: embeddings y límite de secuencia](https://www.sbert.net/docs/package_reference/sentence_transformer/model.html)
+
+## Resultados comprobados · 13 de diciembre de 2026
+
+Tres documentos, 215 páginas y 237 fragmentos (91 + 62 + 84), todos con embeddings de 384 dimensiones y un máximo de 128 tokens. Segunda ingesta: 237 filas, sin duplicados. Seis pruebas unitarias superadas.
+
+### Ejemplo 1
+
+**Pregunta:** ¿Qué es el aprendizaje automático o Machine Learning?
+
+**Respuesta real:**
+
+El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. [Machine Learning - Bloque 1.pdf, p.76]
+El Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. [Machine Learning - Bloque 2.pdf, p.5]
+
+### Ejemplo 2
+
+**Pregunta:** ¿Cuál es la receta de la tortilla de patatas?
+
+**Respuesta real:**
+
+No lo sé
+
+Comprobación adicional: «¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?» → **No lo sé**. Esta pregunta sí recupera contexto cercano (distancia mínima 0,4478): es el modelo quien se abstiene al faltar el dato. Evidencia en `verificacion.json`.
+
+`python verificar.py` repite las comprobaciones del corpus original (tres bloques). Si usas otros documentos, adapta sus aserciones y las preguntas de ejemplo.

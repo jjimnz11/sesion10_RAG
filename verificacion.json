@@ -46,5 +46,10 @@
         "aceptado": true
       }
     ]
+  },
+  "reingesta_sin_duplicados": {
+    "esperados": 237,
+    "observados": 237,
+    "resultado": "OK"
   }
 }
